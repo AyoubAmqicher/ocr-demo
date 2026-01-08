@@ -1,0 +1,8 @@
+
+{
+  "name": "OptiExtract AI",
+  "description": "Assistant expert en optique pour l'extraction automatique de corrections visuelles à partir d'ordonnances manuscrites ou imprimées.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
